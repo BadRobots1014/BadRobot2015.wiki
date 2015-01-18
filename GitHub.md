@@ -1,5 +1,3 @@
-
-
 ### What is GitHub?
 
 GitHub is basically a massive cloud for programmers. It allows multiple programmers to work on a project at the same time. 
@@ -26,12 +24,12 @@ Now, open Eclipse. Click on File -> Import. Open the Git folder and click on "Pr
 
 PAY ATTENTION TO THIS! This is critical to make sure that the robot's code is messed around. 
 
-When you want to push something to your personal repository and submit a pull request, follow these steps:
-1. Make sure that everything has been committed and there are no run-time errors. 
-2. Then, right click the project -> Team -> Remote -> Configure Push to Upstream
-3. Where the box says URI, change it (if necessary) to your personal repository (https://github.com/YourGitHubUsername/BadRobot2015)
-4. Once that is done, go down to Add..., then type "master" and click on the option in the dropdown menu. The line should read "refs/heads/master". This is normal, and you want this to happen. Do the same with the line below it and check Force Update. The final line should read "+refs/heads/master:refs/heads/master". DO NOT MESS WITH THIS LINE! Click OK, then Save and Push.
-5. Your code should now be on your personal GitHub account.
+When you want to push something to your personal repository and submit a pull request, follow these steps:  
+1. Make sure that everything has been committed and there are no run-time errors.  
+2. Then, right click the project -> Team -> Remote -> Configure Push to Upstream  
+3. Where the box says URI, change it (if necessary) to your personal repository (https://github.com/YourGitHubUsername/BadRobot2015)  
+4. Once that is done, go down to Add..., then type "master" and click on the option in the dropdown menu. The line should read "refs/heads/master". This is normal, and you want this to happen. Do the same with the line below it and check Force Update. The final line should read "+refs/heads/master:refs/heads/master". DO NOT MESS WITH THIS LINE! Click OK, then Save and Push.  
+5. Your code should now be on your personal GitHub account.  
 
 When you want to pull from the main repo:
 Do the same thing as above, except go to Team -> Remote -> Configure Fetch from Upstream. In the URI, you want the URI for the main repo (https://github.com/BadRobots1014/BadRobot2015). Do the same thing for the ref mappings, and click Save and Fetch. This should pull the code onto your local repository. If it doesn't let one of the leads know.
