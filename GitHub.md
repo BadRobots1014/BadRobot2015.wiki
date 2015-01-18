@@ -1,3 +1,5 @@
+If you're looking for how to setup GitHub with Eclipse for FRC, scroll down.
+
 ### What is GitHub?
 
 GitHub is basically a massive cloud for programmers. It allows multiple programmers to work on a project at the same time. 
