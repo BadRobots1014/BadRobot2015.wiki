@@ -8,5 +8,5 @@ Also: http://www.javabeginner.com/
 
 Don't worry about going into the depths of Java, all that is necessary to program the robot is understanding the format and logic behind Java programs. Knowing some basic syntax (loops, if statements, and more) is also good knowledge to have.
 
-Finally, this is your Java bible: http://docs.oracle.com/javase/7/docs/api/
+Finally, this is your Java bible: http://docs.oracle.com/javase/8/docs/api/
 This is the Java API.  It contains all the methods in Java.
