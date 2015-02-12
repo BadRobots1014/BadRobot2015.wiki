@@ -8,4 +8,6 @@ The robot features 4 VEX pro mecanum wheels in nearly a square. The wheels are d
 
 **The Drive Train** 
 
-The drive train has four mecanum wheels orientated in a way that lends easily to Java Robot programming.  The ROLLER AXSES of the wheels form an X across the robot.  This makes it very easy to program; one can simply give raw Xbox controller inputs to the RobotDrive mecanum_drive_cartesian library(deadzoned, of course) for field orientated drive.  All of these being true(wheels orientated properly and forming a square in the robot, using librarys and the motors are setInverted as needed), this produces a robot drive that can strafe in any direction at full speed without changing orientation.  
+The drive train has four mecanum wheels orientated in a way that lends easily to Java Robot programming.  The ROLLER AXES of the wheels form an X across the robot.  This makes it very easy to program; one can simply give raw Xbox controller inputs to the RobotDrive mecanum_drive_cartesian library(deadzoned, of course) for field orientated drive.  All of these being true(wheels orientated properly and forming a square in the robot, using librarys and the motors are setInverted as needed), this produces a robot drive that can strafe in any direction at full speed without changing orientation-theoretically.
+
+This was problematic during development.
