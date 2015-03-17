@@ -1,5 +1,5 @@
-## Greater Pittsburgh Regional
-# Strategy
+# Greater Pittsburgh Regional
+## Strategy
 - If teammates are capable of auto, start in auto zone and pick up and pull bin or yellow tote
 - If not, start in landfill and pull out two totes to break it up
 
@@ -10,7 +10,7 @@
 - Bin Strategy: Pick up, drive to human zone and have human drop litter over the wall, then cap tower with filled bin
 
 
-# Strengths
+## Strengths
 - Versatile, able to fill pretty much any role
 - Robust, anti-tip code makes it difficult to topple over
 
@@ -18,6 +18,6 @@
 - Consistent coopertition points
 - Can pull multiple totes at once from landfill
 
-# Working On
+## Working On
 - Mechanism to grab middle bins from landfill
 - Pincer contraption for easier tote grabbing, along with ability to pick up toppled bins
