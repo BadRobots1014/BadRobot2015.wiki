@@ -16,3 +16,5 @@ While Robot is being positioned and arms are being set up...
 
 7. Should be good to go, if it doesn't work break out into a nervous sweat, repeat everything again, and assure 
 Steve and Jacob that it isn't your fault
+
+8. Blame Subash
