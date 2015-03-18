@@ -14,7 +14,9 @@ While Robot is being positioned and arms are being set up...
 
 6. Click on camera, and change "10.10.14.11" to "axis-camera.local"
 
-7. Should be good to go, if it doesn't work break out into a nervous sweat, repeat everything again, and assure 
+7. Hit the play button in the bottom right hand corner and pick the proper boolean for autonomous
+
+8. Should be good to go, if it doesn't work break out into a nervous sweat, repeat everything again, and assure 
 Steve and Jacob that it isn't your fault
 
-8. Blame Subash
+9. Blame Subash
